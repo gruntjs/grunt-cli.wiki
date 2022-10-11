@@ -1,1 +1,1 @@
-> > # > http://gruntjs.com/installing-grunt![]`> ![](http://gruntjs.com/)`(http://gruntjs.com/)> 
+_This page has moved to <https://gruntjs.com/installing-grunt>._
